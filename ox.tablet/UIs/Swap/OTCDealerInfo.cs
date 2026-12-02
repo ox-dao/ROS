@@ -31,7 +31,7 @@ namespace OX.Tablet
             this.uiGroupBox1.Text = otcDealerMerge.InPoolAddress.ToAddress();
             this.bt_transfer.Text = UIHelper.LocalString("去入金", "Go deposit");
             this.lb_usdt_balance.Text = UIHelper.LocalString($"USDT 余额:{balance.ToString()}", $"USDT Balance:{balance.ToString()}");
-            this.lb_state.Text = UIHelper.LocalString($"状态:{OTCDealerMerge.Setting.State.StringValue()}", $"State:{OTCDealerMerge.Setting.State.EngStringValue()}");
+            this.lb_state.Text = string.Empty; //UIHelper.LocalString($"状态:{OTCDealerMerge.Setting.State.StringValue()}", $"State:{OTCDealerMerge.Setting.State.EngStringValue()}");
             this.lb_fee.Text = UIHelper.LocalString($"手续费率:{OTCDealerMerge.Setting.InRate}%", $"Fee Ratio:{OTCDealerMerge.Setting.InRate}%");
 
         }

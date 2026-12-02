@@ -129,6 +129,7 @@ namespace OX.Tablet.UIs.MarkSix
                     }
                 }
                 var balanceStates = SecureHelper.GetExchangeBalanceStates();
+                this.tb_balance.Text = "0";
                 if (balanceStates.TryGetValue(invest.USDT_Asset, out var balanceState))
                 {
                     AvailableBalance = balanceState.AvailableBalance;
